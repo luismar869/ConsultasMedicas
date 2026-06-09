@@ -29,7 +29,7 @@ export function FormularioCita({ cita, onSubmit, onCancel, loading }: Props) {
   const [formError, setFormError] = useState<string | null>(null)
 
   const [form, setForm] = useState({
-    idPaciente: cita ? 0 : 0,          // solo editable al crear
+    idPaciente: cita ? 0 : 0,         
     idDoctor: cita?.idDoctor ?? 0,
     fechaHora: cita?.fechaHora ? cita.fechaHora.slice(0, 16) : '',
     motivo: cita?.motivo ?? '',
@@ -101,7 +101,6 @@ export function FormularioCita({ cita, onSubmit, onCancel, loading }: Props) {
     <form onSubmit={handleSubmit} className="space-y-4">
       {formError && <ErrorAlert message={formError} onClose={() => setFormError(null)} />}
 
-      {/* Paciente — solo al crear */}
       {!cita && (
         <div className="space-y-1">
           <label className="text-sm font-medium">Paciente</label>
@@ -122,7 +121,6 @@ export function FormularioCita({ cita, onSubmit, onCancel, loading }: Props) {
         </div>
       )}
 
-      {/* Médico */}
       <div className="space-y-1">
         <label className="text-sm font-medium">Médico asignado</label>
         <select
@@ -141,7 +139,6 @@ export function FormularioCita({ cita, onSubmit, onCancel, loading }: Props) {
         </select>
       </div>
 
-      {/* Fecha y hora */}
       <div className="space-y-1">
         <label className="text-sm font-medium">Fecha y hora</label>
         <input
@@ -154,7 +151,6 @@ export function FormularioCita({ cita, onSubmit, onCancel, loading }: Props) {
         />
       </div>
 
-      {/* Motivo */}
       <div className="space-y-1">
         <label className="text-sm font-medium">Motivo</label>
         <textarea
@@ -167,7 +163,6 @@ export function FormularioCita({ cita, onSubmit, onCancel, loading }: Props) {
         />
       </div>
 
-      {/* Notas */}
       <div className="space-y-1">
         <label className="text-sm font-medium">
           Notas <span className="text-muted-foreground">(opcional)</span>
@@ -181,7 +176,6 @@ export function FormularioCita({ cita, onSubmit, onCancel, loading }: Props) {
         />
       </div>
 
-      {/* Estado */}
       <div className="space-y-1">
         <label className="text-sm font-medium">Estado</label>
         <select

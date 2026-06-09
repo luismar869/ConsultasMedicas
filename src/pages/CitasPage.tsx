@@ -25,7 +25,6 @@ export function CitasPage() {
       }
       setModal(null)
     } catch {
-      // error ya seteado en el hook
     }
   }
 
@@ -34,7 +33,6 @@ export function CitasPage() {
     try {
       await cancelar(confirmando.id)
     } catch {
-      // error ya seteado
     }
     setConfirmando(null)
   }
@@ -64,7 +62,6 @@ export function CitasPage() {
         />
       )}
 
-      {/* Modal crear/editar */}
       {modal && (
         <div className="fixed inset-0 z-50 flex items-center justify-center bg-black/60 p-4">
           <div className="w-full max-w-md rounded-xl border border-border bg-card p-6 shadow-xl max-h-[90vh] overflow-y-auto">
@@ -81,7 +78,6 @@ export function CitasPage() {
         </div>
       )}
 
-      {/* Modal confirmación cancelación */}
       {confirmando && (
         <div className="fixed inset-0 z-50 flex items-center justify-center bg-black/60 p-4">
           <div className="w-full max-w-sm rounded-xl border border-border bg-card p-6 shadow-xl space-y-4">

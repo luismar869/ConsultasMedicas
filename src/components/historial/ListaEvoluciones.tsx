@@ -18,7 +18,6 @@ export function ListaEvoluciones({ evoluciones }: Props) {
     <div className="space-y-4">
       {evoluciones.map(ev => (
         <div key={ev.id} className="rounded-lg border border-border bg-card p-4 space-y-3">
-          {/* Cabecera: fecha + médico */}
           <div className="flex flex-wrap items-center gap-4 text-sm text-muted-foreground">
             <span className="flex items-center gap-1.5">
               <CalendarDays className="h-4 w-4" />
@@ -33,7 +32,6 @@ export function ListaEvoluciones({ evoluciones }: Props) {
             </span>
           </div>
 
-          {/* Diagnóstico y tratamiento */}
           <div className="grid gap-3 sm:grid-cols-2">
             <div>
               <div className="flex items-center gap-1 text-xs font-medium text-muted-foreground mb-1">
@@ -48,7 +46,6 @@ export function ListaEvoluciones({ evoluciones }: Props) {
             </div>
           </div>
 
-          {/* Notas */}
           {ev.notas && (
             <div>
               <p className="text-xs font-medium text-muted-foreground mb-1">Notas adicionales</p>

@@ -36,14 +36,12 @@ export function HistorialPaciente() {
     setMostrarFormulario(false)
   }
 
-  // ID de la historia clínica del paciente (necesario para crear evoluciones)
   const idHistoriaClinica = historias.length > 0 ? historias[0].id : null
 
   const pacienteActual = pacientes.find(p => p.id === pacienteSeleccionado)
 
   return (
     <div className="space-y-6">
-      {/* Selector de paciente */}
       <div className="space-y-1">
         <label className="text-sm font-medium">Seleccionar paciente</label>
         {loadingPacientes ? (
@@ -64,12 +62,10 @@ export function HistorialPaciente() {
         )}
       </div>
 
-      {/* Historial */}
       {pacienteSeleccionado > 0 && (
         <div className="space-y-4">
           {error && <ErrorAlert message={error} onClose={() => setError(null)} />}
 
-          {/* Cabecera */}
           <div className="flex items-center justify-between">
             <h3 className="font-semibold">
               Historial — {pacienteActual?.nombres} {pacienteActual?.apellidos}
@@ -89,7 +85,6 @@ export function HistorialPaciente() {
             )}
           </div>
 
-          {/* Formulario nueva evolución */}
           {mostrarFormulario && idHistoriaClinica && (
             <div className="rounded-lg border border-border p-4">
               <h4 className="font-medium mb-4">Nueva evolución</h4>
@@ -102,7 +97,6 @@ export function HistorialPaciente() {
             </div>
           )}
 
-          {/* Lista de evoluciones */}
           {loading && !mostrarFormulario ? (
             <LoadingSpinner text="Cargando historial..." />
           ) : (

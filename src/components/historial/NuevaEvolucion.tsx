@@ -70,7 +70,6 @@ export function NuevaEvolucion({ idHistoriaClinica, onSubmit, onCancel, loading 
     <form onSubmit={handleSubmit} className="space-y-4">
       {formError && <ErrorAlert message={formError} onClose={() => setFormError(null)} />}
 
-      {/* Médico */}
       <div className="space-y-1">
         <label className="text-sm font-medium">Médico responsable</label>
         <select
@@ -89,7 +88,6 @@ export function NuevaEvolucion({ idHistoriaClinica, onSubmit, onCancel, loading 
         </select>
       </div>
 
-      {/* Fecha */}
       <div className="space-y-1">
         <label className="text-sm font-medium">Fecha de evolución</label>
         <input
@@ -103,7 +101,6 @@ export function NuevaEvolucion({ idHistoriaClinica, onSubmit, onCancel, loading 
         />
       </div>
 
-      {/* Diagnóstico */}
       <div className="space-y-1">
         <label className="text-sm font-medium">Diagnóstico</label>
         <textarea
@@ -116,7 +113,6 @@ export function NuevaEvolucion({ idHistoriaClinica, onSubmit, onCancel, loading 
         />
       </div>
 
-      {/* Tratamiento */}
       <div className="space-y-1">
         <label className="text-sm font-medium">Tratamiento</label>
         <textarea
@@ -129,7 +125,6 @@ export function NuevaEvolucion({ idHistoriaClinica, onSubmit, onCancel, loading 
         />
       </div>
 
-      {/* Notas */}
       <div className="space-y-1">
         <label className="text-sm font-medium">
           Notas <span className="text-muted-foreground">(opcional)</span>

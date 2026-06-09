@@ -10,11 +10,11 @@ interface Props {
 }
 
 const ESTADO_BADGE: Record<number, string> = {
-  1: 'bg-yellow-500/20 text-yellow-400',  // Pendiente
-  2: 'bg-blue-500/20 text-blue-400',      // Confirmada
-  3: 'bg-red-500/20 text-red-400',        // Cancelada
-  4: 'bg-green-500/20 text-green-400',    // Completada
-  5: 'bg-zinc-500/20 text-zinc-400',      // No asistió
+  1: 'bg-yellow-500/20 text-yellow-400',  
+  2: 'bg-blue-500/20 text-blue-400',      
+  3: 'bg-red-500/20 text-red-400',        
+  4: 'bg-green-500/20 text-green-400',    
+  5: 'bg-zinc-500/20 text-zinc-400',      
 }
 
 export function ListaCitas({ citas, onEditar, onCancelar }: Props) {
@@ -32,7 +32,6 @@ export function ListaCitas({ citas, onEditar, onCancelar }: Props) {
 
   return (
     <div className="space-y-4">
-      {/* Filtros */}
       <div className="flex flex-wrap gap-3">
         <input
           type="date"
@@ -61,7 +60,6 @@ export function ListaCitas({ citas, onEditar, onCancelar }: Props) {
         </select>
       </div>
 
-      {/* Tabla */}
       {filtradas.length === 0 ? (
         <p className="text-center text-sm text-muted-foreground py-8">
           No hay citas que coincidan con los filtros.

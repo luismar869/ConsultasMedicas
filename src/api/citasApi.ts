@@ -4,7 +4,6 @@ const BASE = import.meta.env.VITE_API_URL ?? 'http://localhost:5077'
 
 const api = axios.create({ baseURL: BASE })
 
-// Enum EstadoCita (coincide con el backend C#)
 export const EstadoCita = {
   Pendiente: 1,
   Confirmada: 2,
@@ -23,7 +22,6 @@ export const EstadoCitaLabel: Record<number, string> = {
   5: 'No asistió',
 }
 
-// DTO de respuesta del backend
 export interface Cita {
   id: number
   idDoctor: number
@@ -35,7 +33,6 @@ export interface Cita {
   nombreDoctor: string
 }
 
-// DTO para crear cita (POST /api/citas)
 export interface CrearCitaPayload {
   fechaHora: string
   motivo: string
@@ -45,7 +42,6 @@ export interface CrearCitaPayload {
   idDoctor: number
 }
 
-// DTO para actualizar cita (PUT /api/citas/{id})
 export interface ActualizarCitaPayload {
   id: number
   fechaHora: string
